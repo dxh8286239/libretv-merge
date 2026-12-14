@@ -1,5 +1,5 @@
 {
- "name": "健康影视接口 · 30 源 · 2026-12-13",
+ "name": "健康影视接口 · 29 源 · 2026-12-14",
  "spider": "",
  "wallpaper": "",
  "sites": [
@@ -265,16 +265,6 @@
   },
   {
    "key": "h27",
-   "name": "360资源站",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h28",
    "name": "猫眼资源",
    "type": 1,
    "api": "https://api.maoyanapi.top/api.php/provide/vod",
@@ -284,7 +274,7 @@
    "ext": ""
   },
   {
-   "key": "h29",
+   "key": "h28",
    "name": "滴滴资源站",
    "type": 1,
    "api": "https://api.ddapi.cc/api.php/provide/vod",
@@ -294,7 +284,7 @@
    "ext": ""
   },
   {
-   "key": "h30",
+   "key": "h29",
    "name": "百度云资源站",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod",
