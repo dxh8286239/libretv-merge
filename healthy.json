@@ -1,5 +1,5 @@
 {
- "name": "健康源 (29 点播 / 0 直播) · 2026-12-14 14:11",
+ "name": "健康源 (30 点播 / 0 直播) · 2026-12-15 13:58",
  "version": 2,
  "sources": [
   {
@@ -105,6 +105,10 @@
   {
    "name": "乐播资源站",
    "url": "https://lbapi9.com/api.php/provide/vod"
+  },
+  {
+   "name": "360资源站",
+   "url": "https://360zy.com/api.php/provide/vod"
   },
   {
    "name": "猫眼资源",
