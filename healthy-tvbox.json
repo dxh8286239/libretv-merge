@@ -145,9 +145,9 @@
   },
   {
    "key": "h15",
-   "name": "玉兔资源站",
+   "name": "艾旦资源站",
    "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod",
+   "api": "https://lovedan.net/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
