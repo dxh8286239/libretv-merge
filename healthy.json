@@ -1,5 +1,5 @@
 {
- "name": "健康源 (29 点播 / 0 直播) · 2026-12-18 05:27",
+ "name": "健康源 (29 点播 / 0 直播) · 2026-12-18 12:50",
  "version": 2,
  "sources": [
   {
@@ -21,10 +21,6 @@
   {
    "name": "爱奇艺资源站",
    "url": "https://iqiyizyapi.com/api.php/provide/vod"
-  },
-  {
-   "name": "爱坤资源站",
-   "url": "https://ikunzyapi.com/api.php/provide/vod"
   },
   {
    "name": "暴风资源站",
@@ -109,6 +105,10 @@
   {
    "name": "猫眼资源",
    "url": "https://api.maoyanapi.top/api.php/provide/vod"
+  },
+  {
+   "name": "爱坤资源站",
+   "url": "https://ikunzyapi.com/api.php/provide/vod"
   },
   {
    "name": "滴滴资源站",
