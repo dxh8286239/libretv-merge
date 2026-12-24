@@ -1,11 +1,7 @@
 {
- "name": "健康源 (29 点播 / 0 直播) · 2026-12-24 06:25",
+ "name": "健康源 (28 点播 / 0 直播) · 2026-12-24 18:58",
  "version": 2,
  "sources": [
-  {
-   "name": "暴风资源站",
-   "url": "https://bfzyapi.com/api.php/provide/vod"
-  },
   {
    "name": "辣椒资源站",
    "url": "https://apilj.com/api.php/provide/vod"
@@ -27,10 +23,6 @@
    "url": "https://www.jingpinx.com/api.php/provide/vod"
   },
   {
-   "name": "小鸡资源站",
-   "url": "https://api.xiaojizy.live/provide/vod"
-  },
-  {
    "name": "乐播资源站",
    "url": "https://lbapi9.com/api.php/provide/vod"
   },
@@ -39,8 +31,16 @@
    "url": "https://iqiyizyapi.com/api.php/provide/vod"
   },
   {
-   "name": "百度云资源站",
-   "url": "https://api.apibdzy.com/api.php/provide/vod"
+   "name": "爱坤资源站",
+   "url": "https://ikunzyapi.com/api.php/provide/vod"
+  },
+  {
+   "name": "小鸡资源站",
+   "url": "https://api.xiaojizy.live/provide/vod"
+  },
+  {
+   "name": "暴风资源站",
+   "url": "https://bfzyapi.com/api.php/provide/vod"
   },
   {
    "name": "无尽资源站",
@@ -69,10 +69,6 @@
   {
    "name": "玉兔资源站",
    "url": "https://apiyutu.com/api.php/provide/vod"
-  },
-  {
-   "name": "艾旦资源站",
-   "url": "https://lovedan.net/api.php/provide/vod"
   },
   {
    "name": "豪华资源站",
@@ -111,12 +107,12 @@
    "url": "https://360zy.com/api.php/provide/vod"
   },
   {
-   "name": "爱坤资源站",
-   "url": "https://ikunzyapi.com/api.php/provide/vod"
-  },
-  {
    "name": "滴滴资源站",
    "url": "https://api.ddapi.cc/api.php/provide/vod"
+  },
+  {
+   "name": "百度云资源站",
+   "url": "https://api.apibdzy.com/api.php/provide/vod"
   }
  ],
  "liveSources": []
