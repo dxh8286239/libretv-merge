@@ -1,5 +1,5 @@
 {
- "name": "健康影视接口 · 28 源 · 2026-12-27",
+ "name": "健康影视接口 · 29 源 · 2026-12-28",
  "spider": "",
  "wallpaper": "",
  "sites": [
@@ -25,6 +25,16 @@
   },
   {
    "key": "h3",
+   "name": "小鸡资源站",
+   "type": 1,
+   "api": "https://api.xiaojizy.live/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h4",
    "name": "桃花资源站",
    "type": 1,
    "api": "https://thzy1.me/api.php/provide/vod",
@@ -34,7 +44,7 @@
    "ext": ""
   },
   {
-   "key": "h4",
+   "key": "h5",
    "name": "番茄资源站",
    "type": 1,
    "api": "https://fqzy.me/api.php/provide/vod",
@@ -44,7 +54,7 @@
    "ext": ""
   },
   {
-   "key": "h5",
+   "key": "h6",
    "name": "精品X资源站",
    "type": 1,
    "api": "https://www.jingpinx.com/api.php/provide/vod",
@@ -54,7 +64,7 @@
    "ext": ""
   },
   {
-   "key": "h6",
+   "key": "h7",
    "name": "乐播资源站",
    "type": 1,
    "api": "https://lbapi9.com/api.php/provide/vod",
@@ -64,7 +74,7 @@
    "ext": ""
   },
   {
-   "key": "h7",
+   "key": "h8",
    "name": "爱奇艺资源站",
    "type": 1,
    "api": "https://iqiyizyapi.com/api.php/provide/vod",
@@ -74,20 +84,10 @@
    "ext": ""
   },
   {
-   "key": "h8",
+   "key": "h9",
    "name": "爱坤资源站",
    "type": 1,
    "api": "https://ikunzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h9",
-   "name": "百度云资源站",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -278,6 +278,16 @@
    "name": "滴滴资源站",
    "type": 1,
    "api": "https://api.ddapi.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h29",
+   "name": "百度云资源站",
+   "type": 1,
+   "api": "https://api.apibdzy.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
